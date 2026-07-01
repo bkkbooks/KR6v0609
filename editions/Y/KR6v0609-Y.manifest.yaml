@@ -1,0 +1,564 @@
+canonical_identifier: bkk:krp/KR6v0609/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0609/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 印度佛教思想史
+  identifiers:
+    krp: KR6v0609
+    cbeta: Y34n0032
+    cbeta_old_id: Y34n0032
+    authorityid: CA0008351
+    json_key: Y0032
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y34/Y34n0032.xml
+    old_id: Y34n0032
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0609_001-Y.yaml, hash: 'sha256:6771589326fbd3b2b4c8be272a5f5d86b66c733f5881ce34215e9202c8537189'}
+  - {seq: 2, filename: KR6v0609_002-Y.yaml, hash: 'sha256:aa01a7421727024c1bb86df6579352e999342fdbaae4c614e22d460067765fea'}
+  - {seq: 3, filename: KR6v0609_003-Y.yaml, hash: 'sha256:dd6daa77b61cd6ff5aaf3401f50e59de04c3994b16f199e787a196d465d5adbb'}
+  - {seq: 4, filename: KR6v0609_004-Y.yaml, hash: 'sha256:cce89bde8599d93aaab5e5de490348870c4da04e64ff3510ba69ef938ee4db7e'}
+  - {seq: 5, filename: KR6v0609_005-Y.yaml, hash: 'sha256:df8c6731433f8673161cedef0deab4ab6f63fa292597dcc9adcb9d2e3ab8f152'}
+  - {seq: 6, filename: KR6v0609_006-Y.yaml, hash: 'sha256:7133280639d2b45418c0c3366140f0996cfe9ec89c7197e6f5119d59757dcae6'}
+  - {seq: 7, filename: KR6v0609_007-Y.yaml, hash: 'sha256:770395c71b2f25a3d759052fc1ced4f96bcbbe7462bdc6efe16f4df818abc785'}
+  - {seq: 8, filename: KR6v0609_008-Y.yaml, hash: 'sha256:9c4855c5a3d5a1a18eb6fce3f700f4c1f9e6d34ce28a84dccfc72395914302c1'}
+  - {seq: 9, filename: KR6v0609_009-Y.yaml, hash: 'sha256:4e6efdb61358fcc8d66eb1fcf9856aad07767d0df1cac7c849602c5d71a10e2b'}
+  - {seq: 10, filename: KR6v0609_010-Y.yaml, hash: 'sha256:763d7ca7b62477d03a31ffe8d1f7c44bbd37447e3c8ba89c43d50aea3da1d651'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0609_001-Y.markers.yaml, hash: 'sha256:7d1f2758b8767d435f30e374f87c8cf9109fd494c210b0ad86e557cb815b5083'}
+  - {seq: 2, role: markers, filename: assets/KR6v0609_002-Y.markers.yaml, hash: 'sha256:2d97e84d29a80d4f6cbab48685354d1de1df932d92cad13f1822cee895ad8340'}
+  - {seq: 3, role: markers, filename: assets/KR6v0609_003-Y.markers.yaml, hash: 'sha256:9d1d0047dd5982dbd4ea3dbe78cf594c859c9a70e0265f965de3e228a8f0555d'}
+  - {seq: 4, role: markers, filename: assets/KR6v0609_004-Y.markers.yaml, hash: 'sha256:b7d66150b9925e729801799694dde67458a8cd32d0d0ee02c024dc0c1ececa0b'}
+  - {seq: 5, role: markers, filename: assets/KR6v0609_005-Y.markers.yaml, hash: 'sha256:1dc4b91c3c5ba8a75b317cebecfa595143c15deffd752a9fb9cf6ef0c390e66f'}
+  - {seq: 6, role: markers, filename: assets/KR6v0609_006-Y.markers.yaml, hash: 'sha256:47e6d6074dc61ec440b8f6750345fabf50a43c7468aa8b4c02f510f2de37d385'}
+  - {seq: 7, role: markers, filename: assets/KR6v0609_007-Y.markers.yaml, hash: 'sha256:3dd12da9e0ce5b574bb9bd6ade839e4773da9269381fb6a1c6688f0970242e3a'}
+  - {seq: 8, role: markers, filename: assets/KR6v0609_008-Y.markers.yaml, hash: 'sha256:6b145572e7195f4920f21bb80de4ffdac0bba5ebb2e09a048191f6db341bce02'}
+  - {seq: 9, role: markers, filename: assets/KR6v0609_009-Y.markers.yaml, hash: 'sha256:ad71dd5adf73c202c64557c7271984642ac8f1751acd32db138ae834c93ab115'}
+  - {seq: 10, role: markers, filename: assets/KR6v0609_010-Y.markers.yaml, hash: 'sha256:5f2d0ddbdad280a969349e54a85f23a2bea98e822512d0b8d36b47a02f41ccff'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 15269
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 自序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-2
+    span:
+    - body
+    - 3091
+    - 3091
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-3
+    span:
+    - body
+    - 3228
+    - 3228
+  label: 第一章　「佛法」
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-4
+    span:
+    - body
+    - 3233
+    - 3233
+  label: 第一節　佛法興起與印度的時代文明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-5
+    span:
+    - body
+    - 5979
+    - 5979
+  label: 第二節　釋尊略傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0609_Y_001-mulu-6
+    span:
+    - body
+    - 10108
+    - 10108
+  label: 第三節　中道正法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0609_Y_002-juan-start
+    span:
+    - body
+    - 0
+    - 18131
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0609_Y_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第二章　聖典結集與部派分化
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0609_Y_002-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　舍利塔與結集
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0609_Y_002-mulu-3
+    span:
+    - body
+    - 2319
+    - 2319
+  label: 第二節　部派分化與論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0609_Y_002-mulu-4
+    span:
+    - body
+    - 9643
+    - 9643
+  label: 第三節　部派思想泛論
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0609_Y_003-juan-start
+    span:
+    - body
+    - 0
+    - 13843
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0609_Y_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三章　初期「大乘佛法」
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0609_Y_003-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　初期大乘經的流布
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0609_Y_003-mulu-3
+    span:
+    - body
+    - 3982
+    - 3982
+  label: 第二節　深智大行的大乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0609_Y_003-mulu-4
+    span:
+    - body
+    - 10866
+    - 10866
+  label: 第三節　方便易行的大乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0609_Y_004-juan-start
+    span:
+    - body
+    - 0
+    - 12176
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0609_Y_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四章　中觀大乘——「性空唯名論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0609_Y_004-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　龍樹及其論著
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0609_Y_004-mulu-3
+    span:
+    - body
+    - 2763
+    - 2763
+  label: 第二節　龍樹的思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0609_Y_004-mulu-4
+    span:
+    - body
+    - 10513
+    - 10513
+  label: 第三節　提婆的「百」論
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0609_Y_005-juan-start
+    span:
+    - body
+    - 0
+    - 8899
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0609_Y_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五章　後期「大乘佛法」
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0609_Y_005-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　後期大乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0609_Y_005-mulu-3
+    span:
+    - body
+    - 4782
+    - 4782
+  label: 第二節　如來藏我思想的特色
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0609_Y_006-juan-start
+    span:
+    - body
+    - 0
+    - 22926
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0609_Y_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六章　大乘時代之聲聞學派
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0609_Y_006-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　說一切有部
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0609_Y_006-mulu-3
+    span:
+    - body
+    - 8805
+    - 8805
+  label: 第二節　譬喻、分別說、正量、大眾部
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0609_Y_006-mulu-4
+    span:
+    - body
+    - 14517
+    - 14517
+  label: 第三節　經部興起以後的綜合學派
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0609_Y_007-juan-start
+    span:
+    - body
+    - 0
+    - 16527
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0609_Y_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七章　瑜伽大乘——「虛妄唯識論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0609_Y_007-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　瑜伽行者與論書
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0609_Y_007-mulu-3
+    span:
+    - body
+    - 4202
+    - 4202
+  label: 第二節　瑜伽行者對一般大乘法的見解
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0609_Y_007-mulu-4
+    span:
+    - body
+    - 8445
+    - 8445
+  label: 第三節　瑜伽行派學要
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0609_Y_008-juan-start
+    span:
+    - body
+    - 0
+    - 13514
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0609_Y_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八章　如來藏與「真常唯心論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0609_Y_008-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 第一節　般若學者的佛性說
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0609_Y_008-mulu-3
+    span:
+    - body
+    - 4248
+    - 4248
+  label: 第二節　融唯識而成的「真常唯心論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0609_Y_008-mulu-4
+    span:
+    - body
+    - 10192
+    - 10192
+  label: 第三節　如來藏與「如來論」
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-juan-start
+    span:
+    - body
+    - 0
+    - 24479
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九章　瑜伽、中觀之對抗與合流
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 第一節　瑜伽與中觀論師
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-mulu-3
+    span:
+    - body
+    - 3870
+    - 3870
+  label: 第二節　瑜伽學的發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-mulu-4
+    span:
+    - body
+    - 15307
+    - 15307
+  label: 第三節　中觀學的復興
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0609_Y_009-mulu-5
+    span:
+    - body
+    - 19536
+    - 19536
+  label: 第四節　對抗與合流
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0609_Y_010-juan-start
+    span:
+    - body
+    - 0
+    - 22857
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0609_Y_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第十章　「秘密大乘佛法」
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0609_Y_010-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 第一節　「秘密大乘」的時地因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0609_Y_010-mulu-3
+    span:
+    - body
+    - 5636
+    - 5636
+  label: 第二節　如來（藏）本具與念佛成佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0609_Y_010-mulu-4
+    span:
+    - body
+    - 11589
+    - 11589
+  label: 第三節　金剛乘與天行
+  type: mulu
+  level: 1
+hash: sha256:8df9de039fb72b719ecd3381284b766ac8938265550101b13a6983e05adb0585
